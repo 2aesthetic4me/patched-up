@@ -2,12 +2,12 @@ group = "app.docbt.patched_up"
 
 patches {
     about {
-        name = "Patched-Up"
-        description = "Revived and updated ReVanced patches for Morphe."
-        source = "https://github.com/docbt/patched-up"
-        author = "docbt"
-        contact = "https://github.com/docbt/patched-up/issues"
-        website = "https://github.com/docbt/patched-up"
+        name = "Patched-Up (Filter)"
+        description = "Fork of docbt/patched-up adding the Kleinanzeigen \"Filter Notifications\" patch."
+        source = "https://github.com/2aesthetic4me/patched-up"
+        author = "docbt, 2aesthetic4me"
+        contact = "https://github.com/2aesthetic4me/patched-up/issues"
+        website = "https://github.com/2aesthetic4me/patched-up"
         license = "GPLv3"
     }
 }
