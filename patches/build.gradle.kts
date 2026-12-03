@@ -21,6 +21,12 @@ kotlin {
 dependencies {
     // Used by JsonGenerator.
     implementation(libs.gson)
+
+    testImplementation(kotlin("test"))
+}
+
+tasks.withType<Test>().configureEach {
+    useJUnitPlatform()
 }
 
 tasks {

@@ -130,3 +130,7 @@ node_modules/
 .idea/
 local.properties
 CLAUDE.md
+
+# Local working memory and device-specific test log (not for publication)
+brain.md
+docs/hardware-acceptance.md

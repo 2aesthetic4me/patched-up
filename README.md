@@ -28,7 +28,7 @@ The goal of this project is to migrate missing ReVanced patches to Morphe and ke
 | App | Package | Version | Patches |
 |---|---|---|---|
 | Google News 🎯🌎 | `com.google.android.apps.magazines` | [![Google News](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdocbt%2Fpatched-up%2Fmain%2Fversions.json&query=%24.googleNews&label=&color=blue&style=flat-square)](versions.json) | Custom Tabs, GMS Support |
-| Kleinanzeigen 🎯 | `com.ebay.kleinanzeigen` | [![Kleinanzeigen](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdocbt%2Fpatched-up%2Fmain%2Fversions.json&query=%24.kleinanzeigen&label=&color=blue&style=flat-square)](versions.json) | Hide Ads, Hide Pur, Remove Tracking Params |
+| Kleinanzeigen 🎯 | `com.ebay.kleinanzeigen` | [![Kleinanzeigen](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdocbt%2Fpatched-up%2Fmain%2Fversions.json&query=%24.kleinanzeigen&label=&color=blue&style=flat-square)](versions.json) | Hide Ads, Hide Pur, Remove Tracking Params, Filter Notifications |
 
 > 🌎 Supports MicroG integration.
 >
@@ -63,6 +63,7 @@ The goal of this project is to migrate missing ReVanced patches to Morphe and ke
 | 🚫 Hide Ads | Hides sponsored ads and Google Ads. Also disables Microsoft Clarity analytics. |
 | 🔕 Hide Pur | Hides the Pur ad-free subscription option from the settings menu. |
 | 🔗 Remove Tracking Params | Removes UTM tracking parameters from URLs shared via the in-app share function. |
+| 🔔 Filter Notifications | Suppresses unwanted notifications (saved-search results, price changes, recommendations, marketing) while keeping personal messages and important account/security notifications. Unknown types are always let through. Each category is a toggleable option. See [docs/](docs/compatibility.md). |
 
 &nbsp;
 ## How to use
@@ -94,6 +95,7 @@ The goal of this project is to migrate missing ReVanced patches to Morphe and ke
    - **Hide Ads** *(this repository)*
    - **Hide Pur** *(this repository)*
    - **Remove Tracking Params** *(this repository — optional)*
+   - **Filter Notifications** *(this repository — optional; options for each notification category)*
 
 &nbsp;
 ## Contributing
